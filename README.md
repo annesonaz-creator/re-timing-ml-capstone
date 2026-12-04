@@ -3,7 +3,7 @@
 **AI for Finance — Final Capstone Project (Type A: Free Application)**
 Author: Anne-Sophie · MIF 2026, IE Business School · Prof. Josep Gisbert
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<USERNAME>/<REPO>/blob/main/RE_timing_capstone_v4.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/annesonaz-creator/re-timing-ml-capstone/blob/main/RE_timing_capstone_v4.ipynb)
 
 ## Question
 
